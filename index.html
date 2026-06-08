@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>오늘 뭐 먹지?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=20260608-2" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">오늘모먹지</p>
+          <h1 id="page-title">
+            <span>오늘</span>
+            <span>뭐 먹지?</span>
+          </h1>
+          <p class="subtitle">
+            <span>음식 종류를 고르면</span>
+            <span>메뉴와 서울 식당을 함께 추천해요.</span>
+          </p>
+        </div>
+        <div class="plate" aria-hidden="true">
+          <span class="plate-item">🍜</span>
+          <span class="plate-item">🥘</span>
+          <span class="plate-item">🍝</span>
+          <span class="plate-item">🍣</span>
+        </div>
+      </section>
+
+      <section class="category-panel" aria-label="음식 카테고리 선택">
+        <button class="category-card korean" type="button" data-category="korean">
+          <span class="food-icon" aria-hidden="true">🥘</span>
+          <span class="category-copy">
+            <strong>한식</strong>
+            <small>든든하고 익숙한 한 끼</small>
+          </span>
+        </button>
+        <button class="category-card chinese" type="button" data-category="chinese">
+          <span class="food-icon" aria-hidden="true">🥟</span>
+          <span class="category-copy">
+            <strong>중식</strong>
+            <small>불맛 나는 중식 메뉴</small>
+          </span>
+        </button>
+        <button class="category-card japanese" type="button" data-category="japanese">
+          <span class="food-icon" aria-hidden="true">🍣</span>
+          <span class="category-copy">
+            <strong>일식</strong>
+            <small>깔끔한 일본식 한 끼</small>
+          </span>
+        </button>
+        <button class="category-card western" type="button" data-category="western">
+          <span class="food-icon" aria-hidden="true">🍝</span>
+          <span class="category-copy">
+            <strong>양식</strong>
+            <small>파스타부터 스테이크</small>
+          </span>
+        </button>
+      </section>
+
+      <section class="result-panel" aria-live="polite" hidden>
+        <button class="back-button" type="button" id="backButton">← 카테고리 다시 고르기</button>
+        <div class="result-visual" id="resultVisual" aria-hidden="true">🥘</div>
+        <p class="result-category" id="resultCategory">한식 추천</p>
+        <h2 id="menuName">김치찌개</h2>
+        <p class="menu-note" id="menuNote">얼큰하고 든든한 메뉴가 잘 맞아요.</p>
+        <article class="restaurant-card" aria-labelledby="restaurantTitle">
+          <p class="restaurant-label">메뉴 맞춤 서울 추천 식당</p>
+          <h3 id="restaurantTitle">농민백암순대 강남직영점</h3>
+          <p class="restaurant-meta" id="restaurantMeta">강남구 역삼동 · 카카오 평점 4.6점</p>
+          <p class="restaurant-note" id="restaurantNote">리뷰 표본이 큰 한식 추천 식당이에요.</p>
+          <a class="restaurant-link" id="restaurantLink" href="#" target="_blank" rel="noreferrer">
+            식당 정보 보기
+          </a>
+        </article>
+        <button class="reroll-button" type="button" id="rerollButton">다른 메뉴 뽑기</button>
+      </section>
+    </main>
+
+    <script src="./script.js?v=20260608-2"></script>
+  </body>
+</html>
